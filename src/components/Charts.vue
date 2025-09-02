@@ -10,7 +10,6 @@ import {
   LinearScale,
   PointElement,
   ArcElement,
-  plugins,
 } from "chart.js";
 import { ref, onMounted } from "vue";
 

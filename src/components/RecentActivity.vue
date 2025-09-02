@@ -1,4 +1,14 @@
-<script setup></script>
+<script setup>
+import { ref } from 'vue';
+
+const recentActivities = ref([
+    {type: 'User login', time:'10:30PM', icon:'check'},
+    {type: 'New Order', time:'10:30PM', icon:'check'},
+    {type: 'System Update', time:'10:30PM', icon:'check'},
+    {type: 'User login', time:'10:30PM', icon:'check'},
+    {type: 'User login', time:'10:30PM', icon:'check'},
+])
+</script>
 
 <template>
     <div class="card bg-base-100 shadow dark:bg-white/5 dark;backdrop-blur-md dark:[webkit-backdrop-filter;blur(10px)] dark:border-white/20">
@@ -23,7 +33,7 @@
                         <div class="timeline-end timeline-box bg-white dark:bg-backgroundDark">
                             {{ activity.type }}
                         </div>
-                        <hr class="bg-primary">
+                        <hr class="bg-primary" />
                     </template>
                 </li>
             </ul>
